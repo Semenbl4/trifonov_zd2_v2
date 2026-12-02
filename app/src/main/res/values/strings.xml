@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">trifonov_zd2_v6</string>
+    <string name="hello_world">Hello, %1$s!</string>
+    <string name="pincode_text">ПИН-код (4 цифры)</string>
+    <string name="continue_text">Продолжить</string>
+    <string name="name">Ваше имя</string>
+    <string name="regist">Регистрация профиля</string>
+    <string name="tap_btn">Нажми кнопку для загрузки цитаты</string>
+    <string name="load_citate_api">Загрузить Цитату из API\n</string>
+    <string name="prakt">Занятие</string>
+    <string name="min_text">Мин.</string>
+    <string name="room">В сохраненные</string>
+    <string name="back_btn_text">Назад</string>
+    <string name="hellooo">Привет!</string>
+    <string name="api">Занятие и цитаты\n</string>
+    <string name="saved_prakts">Сохраненные занятие</string>
+    <string name="empty_text">Пусто</string>
+    <string name="id_for_del">ID для удаления</string>
+    <string name="del_by_id">Удалить по ID</string>
+</resources>
